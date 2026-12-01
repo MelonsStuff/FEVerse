@@ -10,7 +10,7 @@ Melon / Cherry - worked on this script
 Clean Up Guide:
 Use: table.insert(ScriptCache.ActiveConnections, CONNECTION)
 for when youre making connections that should disconnect when you reset
-^ Examples: Mouse inputs, events, etc (THIS EXPECTS "RBXScriptConnectio")
+^ Examples: Mouse inputs, events, etc (THIS EXPECTS "RBXScriptConnection")
 
 Use: table.insert(ScriptCache.TrashBin, OBJECT)
 for when youre creating objects that should be deleted when you reset
