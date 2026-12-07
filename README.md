@@ -6,7 +6,7 @@
 - TheGuardian - Helps around with bug fixing
 - STEVETHEREALONE - Created the .anim format (used in some scripts for the emote library)
 
-
+```text
      -         ''`-
     (     -..      \
   ,/         -      |
@@ -31,3 +31,4 @@
  \ ´      |   .  |           |
   ''--.... ....`-)           (
           '    <´´
+```
