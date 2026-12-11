@@ -1170,8 +1170,8 @@ Accessories = {
 { Name = "RigLowerLeftLeg", MeshId = "18614790719", TextureId = "18614777867", Offset = CFrame.identity * CFrame.Angles(0, CherryClub1a10(180), 0) },
 { Name = "RigUpperRightLeg", MeshId = "136378854630150", TextureId = "120675101379312", Offset = CFrame.identity },
 { Name = "RigUpperLeftLeg", MeshId = "18989397242", TextureId = "18989397363", Offset = CFrame.identity },
-{ Name = "RigLowerLeftArm", MeshId = "123388937940630", TextureId = "84429400539007", Offset = CFrame.identity * CFrame.Angles(CherryClub1a10(90), 0, CherryClub1a10(-90)) },
-{ Name = "RigLowerRightArm", MeshId = "117554824897780", TextureId = "84429400539007", Offset = CFrame.identity * CFrame.Angles(CherryClub1a10(90), 0, CherryClub1a10(90)) },
+--{ Name = "RigLowerLeftArm", MeshId = "123388937940630", TextureId = "84429400539007", Offset = CFrame.identity * CFrame.Angles(CherryClub1a10(90), 0, CherryClub1a10(-90)) },
+--{ Name = "RigLowerRightArm", MeshId = "117554824897780", TextureId = "84429400539007", Offset = CFrame.identity * CFrame.Angles(CherryClub1a10(90), 0, CherryClub1a10(90)) },
 { Name = "RigUpperRightArm", MeshId = "136000704446163", TextureId = "70374418157305", Offset = CFrame.identity * CFrame.Angles(0, 0, CherryClub1a10(-90)) },
 { Name = "RigUpperLeftArm", MeshId = "85336536194577", TextureId = "70374418157305", Offset = CFrame.identity * CFrame.Angles(0, 0, CherryClub1a10(90)) },
 -- Block rig
